@@ -1,0 +1,13 @@
+# Secrets and local configuration
+config.local.php
+.env
+
+# User uploads (keep the directory itself)
+/uploads/*
+!/uploads/.gitkeep
+!/uploads/.htaccess
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
